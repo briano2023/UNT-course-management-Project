@@ -39,3 +39,136 @@ const SUGGESTED = {
   "CSCE 4000":6,"ART 1000":6,"ELEC 3000":6,
   "CSCE 4001":7,"PHIL 1000":7,"ELEC 3001":7
 };
+
+const SECTIONS = [
+
+  {id: "CSCE1030-001",
+    code: "CSCE 1030",
+    section: "001",
+    days: ["M", "W", "F"],
+    start: "09:00",
+    end: "09:50",
+    instructor: "Dr. Smith",
+    location: "Discovery Park",
+    status: "Open",
+    credits: 3
+  },
+
+  {
+    id: "CSCE1030-002",
+    code: "CSCE 1030",
+    section: "002",
+    days: ["T", "TH"],
+    start: "11:00",
+    end: "12:20",
+    instructor: "Dr. Johnson",
+    location: "Discovery Park",
+    status: "Open",
+    credits: 3
+  },
+
+  {
+    id: "CSCE1040-001",
+    code: "CSCE 1040",
+    section: "001",
+    days: ["M", "W"],
+    start: "13:00",
+    end: "14:20",
+    instructor: "Dr. Williams",
+    location: "Discovery Park",
+    status: "Open",
+    credits: 3
+  },
+
+  {
+    id: "CSCE2100-001",
+    code: "CSCE 2100",
+    section: "001",
+    days: ["T", "TH"],
+    start: "09:30",
+    end: "10:50",
+    instructor: "Dr. Brown",
+    location: "Discovery Park",
+    status: "Open",
+    credits: 3
+  },
+
+  {
+    id: "CSCE2110-001",
+    code: "CSCE 2110",
+    section: "001",
+    days: ["M", "W", "F"],
+    start: "11:00",
+    end: "11:50",
+    instructor: "Dr. Davis",
+    location: "Discovery Park",
+    status: "Closed",
+    credits: 3
+  },
+
+  {
+    id: "CSCE3110-001",
+    code: "CSCE 3110",
+    section: "001",
+    days: ["T", "TH"],
+    start: "13:00",
+    end: "14:20",
+    instructor: "Dr. Wilson",
+    location: "Discovery Park",
+    status: "Open",
+    credits: 3
+  },
+
+  {
+    id: "MATH1710-001",
+    code: "MATH 1710",
+    section: "001",
+    days: ["M", "W", "F"],
+    start: "10:00",
+    end: "10:50",
+    instructor: "Dr. Miller",
+    location: "General Academic Building",
+    status: "Open",
+    credits: 4
+  },
+
+  {
+    id: "MATH1710-002",
+    code: "MATH 1710",
+    section: "002",
+    days: ["T", "TH"],
+    start: "14:00",
+    end: "15:20",
+    instructor: "Dr. Taylor",
+    location: "General Academic Building",
+    status: "Open",
+    credits: 4
+  },
+
+  {
+    id: "ENGL1310-001",
+    code: "ENGL 1310",
+    section: "001",
+    days: ["M", "W", "F"],
+    start: "12:00",
+    end: "12:50",
+    instructor: "Dr. Anderson",
+    location: "Auditorium Building",
+    status: "Open",
+    credits: 3
+  },
+
+  {
+    id: "PHYS1710-001",
+    code: "PHYS 1710",
+    section: "001",
+    days: ["T", "TH"],
+    start: "15:30",
+    end: "16:50",
+    instructor: "Dr. Thomas",
+    location: "Physics Building",
+    status: "Open",
+    credits: 4
+  }
+
+];
