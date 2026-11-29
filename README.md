@@ -1,7 +1,5 @@
 # UNT-course-management-Project
 
-# UNT Course Manager
-
 CSCE 3420 Internet Programming - Final Project
 
 **Team:** Brian Okekeuche, Eden Johnson, Tharindu Marambage
