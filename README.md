@@ -2,7 +2,7 @@
 
 CSCE 3420 Internet Programming - Final Project
 
-**Team:** Brian Okekeuche, Eden Johnson, Tharindu Marambage
+**Team:** Brian Okekeuche, Eden Johanson, Tharindu Marambage
 **Repository:** https://github.com/briano2023/UNT-course-management-Project
 
 UNT Course Manager is a web application that helps UNT students plan their degree. A student can browse the courses for their major, build a semester-by-semester degree path, find course sections, build a weekly schedule that detects time conflicts, and track credits transferred from other schools.
